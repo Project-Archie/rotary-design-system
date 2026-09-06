@@ -1,0 +1,68 @@
+{
+  "$schema": "https://claude.ai/schemas/design-system-spec-v1.json",
+  "name": "Rotary Design System",
+  "description": "Design tokens, components, and preview cards for producing on-brand Rotary club, district, and zone materials. Grounded in the Rotary Brand Center as captured 2026-09-05. Ships no Rotary marks, icons, or licensed fonts.",
+  "version": "0.2.0",
+  "tokens": "tokens.json",
+  "styles": ["colors_and_type.css", "styles.css"],
+  "components": {
+    "path": "components",
+    "entries": [
+      {
+        "name": "Header",
+        "source": "components/Header/Header.jsx",
+        "types": "components/Header/Header.d.ts",
+        "preview": "components/Header/header.html",
+        "description": "Site header with a reserved logo zone, nav, and gold call to action."
+      },
+      {
+        "name": "Hero",
+        "source": "components/Hero/Hero.jsx",
+        "types": "components/Hero/Hero.d.ts",
+        "preview": "components/Hero/hero.html",
+        "description": "Full-bleed hero with a photographic ground and Royal Blue overlay."
+      },
+      {
+        "name": "AreasOfFocus",
+        "source": "components/AreasOfFocus/AreasOfFocus.jsx",
+        "types": "components/AreasOfFocus/AreasOfFocus.d.ts",
+        "preview": "components/AreasOfFocus/areasoffocus.html",
+        "description": "Seven areas of focus in the fixed published order, each medallion in its official color."
+      },
+      {
+        "name": "PeopleOfAction",
+        "source": "components/PeopleOfAction/PeopleOfAction.jsx",
+        "types": "components/PeopleOfAction/PeopleOfAction.d.ts",
+        "preview": "components/PeopleOfAction/peopleofaction.html",
+        "description": "Split editorial panel with image, heading, and serif pullquote on a gold rule."
+      },
+      {
+        "name": "StatsBand",
+        "source": "components/StatsBand/StatsBand.jsx",
+        "types": "components/StatsBand/StatsBand.d.ts",
+        "preview": "components/StatsBand/statsband.html",
+        "description": "Proof-point band of large gold numerals on Royal Blue."
+      },
+      {
+        "name": "Footer",
+        "source": "components/Footer/Footer.jsx",
+        "types": "components/Footer/Footer.d.ts",
+        "preview": "components/Footer/footer.html",
+        "description": "Footer with a reserved logo zone on Royal Blue and gold column heads."
+      }
+    ]
+  },
+  "previews": "preview",
+  "uiKits": ["ui_kits/rotary-org"],
+  "thumbnail": "thumbnail.html",
+  "license": {
+    "id": "CC-BY-4.0",
+    "appliesTo": "The files in this system: tokens, stylesheets, component source, preview cards, and documentation.",
+    "excludes": "Rotary marks, logos, names, areas of focus icons, photography, and the licensed Frutiger and Sentinel typefaces. None of these are included in this repository. They remain the property of Rotary International or their respective licensors and are governed by the Rotary Brand Center and Rotary International licensing.",
+    "notice": "LICENSE-NOTE.md"
+  },
+  "source": {
+    "governing": "Rotary Brand Center (brandcenter.rotary.org), captured 2026-09-05",
+    "legacy": "2014 Voice and Visual Identity Guidelines, retained only inside labeled legacy blocks"
+  }
+}

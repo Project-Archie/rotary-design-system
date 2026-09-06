@@ -1,0 +1,11 @@
+.DS_Store
+_ds_bundle.js
+_ds_manifest.json
+_adherence.oxlintrc.json
+.thumbnail
+assets/
+uploads/
+fonts/*.woff2
+fonts/*.woff
+fonts/*.otf
+fonts/*.ttf
